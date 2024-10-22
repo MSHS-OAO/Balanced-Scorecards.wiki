@@ -14,15 +14,7 @@
 
 # BSC_PATIENT_EXPERIENCE_REPO
 * Contains all site patient experience data
-* Logic to create METRIC_NAME_SUBMITTED:
-     `(Metric_Name_Submitted = ifelse(Metric %in% "Site_Mean",
-                                                paste0(Question_Clean, " - Score"),
-                                                ifelse(Metric %in% "Site_N" & Incl_N,
-                                                       paste0(Question_Clean, " - N"),
-                                                       ifelse(Metric %in% "All_PG_Database_Rank" &
-                                                                Incl_AllHosp_Rank,
-                                                              "Rank - All Hospitals",
-                                                              NA))))`
+* METRIC_NAME_SUBMITTED is created by unpivoting the columns SITE_MEAN, SITE_N, ALL_PG_DATABASE_MEAN, ALL_PG_DATABASE_N, ALL_PG_DATABASE_RANK
 * FK: Service, Question_Clean
 
 # BSC_TARGET_STATUS
