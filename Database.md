@@ -1,5 +1,5 @@
 # SUMMARY_REPO
-* Contain all site operational, finance, and premier metrics.  The PREMIER_REPORITNG_PERIOD column contains a full date only for Premier metrics we we can display the ending reporting period date; all other metrics have a month and year.
+* Contain all site operational, finance, and premier metrics.  The PREMIER_REPORITNG_PERIOD column contains a full date only for Premier metrics so we can display the ending reporting period date; all other metrics have a month and year.
 * FK: Service, Metric_Name_Submitted
 * FK: Service, Metric_Name_Submitted, Site
 
