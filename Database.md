@@ -1,6 +1,7 @@
 # SUMMARY_REPO
 * Contain all site operational, finance, and premier metrics
 * FK: Service, Metric_Name_Submitted
+* FK: Service, Metric_Name_Submitted, Site
 
 
 # BSC_MAPPING_FILE
