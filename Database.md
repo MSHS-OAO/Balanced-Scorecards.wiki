@@ -27,6 +27,7 @@
 
 # BSC_TARGET_STATUS
 * Contains the targets for site metrics that include operations, finance, and premier
+* Target for finance data is within 2% of the budget, this need to be calculated on the fly 
 * FK: Service, Metric_Name_Submitted, Site
 
 # BSC_OVERTIME_MAPPING
