@@ -14,7 +14,10 @@
 
 # BSC_PATIENT_EXPERIENCE_REPO
 * Contains all site patient experience data
-* METRIC_NAME_SUBMITTED is created by unpivoting the columns SITE_MEAN, SITE_N, ALL_PG_DATABASE_MEAN, ALL_PG_DATABASE_N, ALL_PG_DATABASE_RANK
+* METRIC_NAME_SUBMITTED is created by unpivoting the columns SITE_MEAN, SITE_N, ALL_PG_DATABASE_RANK
+     for column SITE_MEAN METRIC_NAME_SUBMITTED = CONCAT(QUESTION_CLEAN, " - Score")
+     for column SITE_N METRIC_NAME_SUBMITTED = CONCAT(QUESTION_CLEAN, " - N")
+     for column ALL_PG_DATABASE_RANK METRIC_NAME_SUBMITTED = "Rank - All Hospitals"
 * REPORTINGTYPE column differentiates between Monthly and YTD data
 * FK: Service, Question_Clean
 
