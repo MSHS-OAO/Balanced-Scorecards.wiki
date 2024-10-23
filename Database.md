@@ -22,6 +22,7 @@
 
      ALL_PG_DATABASE_RANK: METRIC_NAME_SUBMITTED = "Rank - All Hospitals"
 * REPORTINGTYPE column differentiates between Monthly and YTD data
+* For Monthly data the REPORT_DATE_START is the reporting month while for YTD data the REPORT_DATE_START is the beginning of the year
 * FK: Service, Question_Clean
 
 # BSC_TARGET_STATUS
