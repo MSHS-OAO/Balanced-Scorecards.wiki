@@ -8,6 +8,7 @@ flowchart LR
       BSCMDF[(BSC_METRICS_FINAL_DF)]
       SUMREPO[(SUMMARY REPO)]
       BSCMAPPING[(BSC_MAPPING_TABLE)]
+      BSCPTEXP[(BSC_PATIENT_EXPERIENCE_<br>REPO)]
       BSCTARGET[(BSC_TARGET_STATUS)]
 
     end
@@ -22,6 +23,7 @@ flowchart LR
    BSCMDF --> SRVR
    BSCTARGET --> SRVR
    BSCMAPPING --> SRVR
+   BSCPTEXP--> SRVR
 
  
 
@@ -31,7 +33,7 @@ flowchart LR
     classDef cyan fill:#06ABEB,stroke:#06ABEB,color:#ffffff
     classDef magenta fill:#DC298D,stroke:#ffffff,color:#ffffff
     classDef gray fill:#63666A,stroke:#63666A,color:#ffffff
-    class SUMREPO,BSCMAPPING,BSCTARGET navy
+    class SUMREPO,BSCMAPPING,BSCTARGET,BSCPTEXP navy
     class UI,SRVR cyan
     class BSCMDF magenta
     class USR gray
