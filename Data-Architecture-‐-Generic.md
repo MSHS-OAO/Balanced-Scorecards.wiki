@@ -23,7 +23,7 @@ flowchart LR
    BSCMDF --> SRVR
    BSCTARGET --> SRVR
    BSCMAPPING --> SRVR
-   BSCPTEXP--> SRVR
+   BSCPTEXP <--> SRVR
 
  
 
