@@ -1,12 +1,12 @@
 ```mermaid
 flowchart LR
-    subgraph Shiny["Data Sources"]
+    subgraph Shiny["Shiny"]
         EPIC[Epic Clarity/MSX Extracts]
         ORA[("Oracle ADW<br>(internal refresh procs and views)")]
         EMAIL[Data Dumps via Email/Sharepoint/One Drive]
         XLS[Excel / CSV Inputs in Shared Drive]
     end
-    subgraph Oracle["Development"]
+    subgraph Oracle["Oracle"]
         RS[POSIT Workbench]
         GH[GitHub Repos]
     end
